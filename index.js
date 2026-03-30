@@ -104,3 +104,111 @@ for (let i = 0; i < 100; i++) {
   }
   console.log(i);
 }
+
+
+
+
+// 32-masala: 
+let sum32 = 0;
+let i32 = 1;
+while (i32 <= 100) {
+    if (i32 % 2 !== 0) {
+        sum32 += i32;
+    }
+    i32++;
+}
+console.log("32-masala (Toq sonlar yig'indisi):", sum32);
+
+
+// 33-masala: 
+let word33 = "Marvel";
+let reversed33 = "";
+let i33 = word33.length - 1;
+while (i33 >= 0) {
+    reversed33 += word33[i33];
+    i33--;
+}
+console.log("33-masala (Teskari so'z):", reversed33);
+
+
+// 34-masala: 
+console.log("34-masala (5 ga bo'linadiganlar):");
+let i34 = 1;
+do {
+    if (i34 % 5 === 0) {
+        console.log(i34);
+    }
+    i34++;
+} while (i34 <= 50);
+
+
+// 35-masala: 
+let i35 = 1;
+while (i35 <= 10) {
+    console.log(i35 + ". Salom, dunyo!");
+    i35++;
+}
+
+
+// 36-masala: 
+let sum36 = 0;
+let i36 = 1;
+while (i36 <= 10) {
+    sum36 += i36;
+    i36++;
+}
+console.log("36-masala (1-10 yig'indisi):", sum36);
+
+
+// 37-masala: 
+let str37 = "abba";
+let back37 = "";
+let i37 = str37.length - 1;
+while (i37 >= 0) {
+    back37 += str37[i37];
+    i37--;
+}
+console.log("37-masala (Palindrom):", str37 === back37 ? "Palindrom" : "Palindrom emas");
+
+
+// 38-masala: 
+let A = 1, B = 20;
+let count38 = 0, totalSum38 = 0;
+let n38 = A;
+while (n38 <= B) {
+    let isPrime = true;
+    if (n38 < 2) isPrime = false;
+    let j = 2;
+    while (j * j <= n38) {
+        if (n38 % j === 0) {
+            isPrime = false;
+            break;
+        }
+        j++;
+    }
+    if (isPrime) {
+        count38++;
+        totalSum38 += n38;
+    }
+    n38++;
+}
+console.log(`38-masala (Tub sonlar): Soni: ${count38}, Yig'indisi: ${totalSum38}`);
+
+
+// 39-masala: 
+let i39 = 1;
+while (i39 <= 10) {
+    if (i39 % 5 === 0) {
+        console.log("39-masala (5 ga bo'linuvchi):", i39);
+    }
+    i39++;
+}
+
+
+// 40-masala: 
+let i40 = 1;
+console.log("40-masala (Kvadratlar):");
+do {
+    console.log(`${i40} ning kvadrati: ${i40 * i40}`);
+    i40++;
+} while (i40 <= 5);
